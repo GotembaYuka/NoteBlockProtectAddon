@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "音ブロック保護アドオン v1.0.0",
+    "description": "音ブロックをいじれないようにできるアドオン！\nby Yuka0813",
+    "uuid": "1e93e46d-4afb-469a-b65c-cbe68139ea7e",
+    "version": [ 1, 0, 0 ],
+    "min_engine_version": [ 1, 13, 0 ]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "68d178eb-002b-41bc-b46d-7f4fd4e92599",
+      "version": [ 1, 0, 0 ],
+      "entry": "scripts/Main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ]
+}
